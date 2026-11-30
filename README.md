@@ -69,7 +69,7 @@ HTMLとCSSを使ったハンズオンのリポジトリです。
     </body>
     </html>
     ```
-    
+
     - 各タグの説明
         
         ### **`<!DOCTYPE html>`**
@@ -429,7 +429,7 @@ CSS (Cascading Style Sheets) は、HTMLのスタイルを指定するための�
         background-size: cover;
     }
     ```
-    
+                                            
     - **`background-image`**: 背景画像を指定します。
     - **`background-size: cover`**: 画像をページ全体にカバーさせる設定です。
     
